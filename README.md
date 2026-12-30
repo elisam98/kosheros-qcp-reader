@@ -6,6 +6,7 @@ no reader for it, so in Google Messages such a voice note stays at 00:00 and nev
 regular Android phones have complained about these files on Verizon's own community forum for years.
 
 This is a small Android media extractor that plays them. It is part of KosherOS, by SafeTelecom.
+The source is published at https://github.com/elisam98/kosheros-qcp-reader.
 
 - Put the folder in an Android 16 or 17 source tree and add `libkosqcpextractor` to `PRODUCT_PACKAGES`.
 - It installs to `/system_ext/lib64/extractors`. Android loads it from there by itself, in the restricted
